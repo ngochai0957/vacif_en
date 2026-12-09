@@ -1,0 +1,133 @@
+<!--
+title: Proxmox VE, Backup Server, Mail Gateway & Datacenter Manager
+description: Proxmox VE (KVM + LXC, Cluster, Live Migration, HA, Ceph & ZFS, Web Management), Proxmox Backup Server, Mail Gateway & Datacenter Manager — deployed by VaciF in Vietnam.
+vi: https://vacif.com/giai-phap-san-pham-proxmox/
+nav: products
+parent: Partners & Products|products/
+crumb: Proxmox
+-->
+<section class="page-hero page-hero--split">
+  <div class="container">
+    <div>
+      <ol class="breadcrumb">
+        <li><a href="{{root}}index.html">Home</a></li>
+        <li><a href="{{root}}products/">Partners &amp; Products</a></li>
+        <li aria-current="page">Proxmox</li>
+      </ol>
+      <p class="eyebrow">Technology Partner</p>
+      <h1>Proxmox Open-Source Virtualization Ecosystem</h1>
+      <p class="lead">Four integrated solutions on one unified infrastructure: Proxmox VE, Proxmox Backup Server, Proxmox Mail Gateway and Datacenter Manager — enterprise reliability without vendor lock-in.</p>
+      <div class="btn-row">
+        <a class="btn btn--light" href="#consult">Request Proxmox Sizing {{icon:arrow-right}}</a>
+        <a class="btn btn--ghost" href="#catalog">Browse Product Catalog</a>
+      </div>
+    </div>
+    <div class="page-hero__visual"><div class="page-hero__logo"><img src="{{root}}assets/images/partners/proxmox.png" alt="Proxmox"></div></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Four solutions. One unified infrastructure.</p>
+      <h2>Connect virtualization, data protection, email security &amp; multi-cluster management</h2>
+    </div>
+    <div class="grid grid--4">
+      <a class="card card--hover reveal" href="#px-ve"><div class="card__icon">{{icon:cpu}}</div><h3>Proxmox VE</h3><p>Server virtualization with KVM virtual machines and LXC containers.</p><span class="link-arrow">Explore {{icon:arrow-right}}</span></a>
+      <a class="card card--hover reveal" href="#px-suite"><div class="card__icon">{{icon:refresh}}</div><h3>Backup Server</h3><p>Incremental, deduplicated backups and flexible data recovery.</p><span class="link-arrow">Explore {{icon:arrow-right}}</span></a>
+      <a class="card card--hover reveal" href="#px-suite"><div class="card__icon">{{icon:mail}}</div><h3>Mail Gateway</h3><p>Protect email against spam, malware and phishing attacks.</p><span class="link-arrow">Explore {{icon:arrow-right}}</span></a>
+      <a class="card card--hover reveal" href="#px-suite"><div class="card__icon">{{icon:layers}}</div><h3>Datacenter Manager</h3><p>Centralized management across multiple clusters and sites.</p><span class="link-arrow">Explore {{icon:arrow-right}}</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft" id="catalog" data-catalog>
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Product &amp; feature catalog</p>
+      <h2>Proxmox Capabilities &amp; Architecture</h2>
+      <p>Click any component to inspect technical details and deployment considerations.</p>
+    </div>
+
+    <div class="catalog-grid">
+      <div class="catalog-col" id="px-ve">
+        <details open>
+          <summary>Proxmox VE (Virtual Environment)</summary>
+          <div class="catalog-body">
+            <div class="catalog-group">
+              <h3>Compute, Clustering &amp; Storage</h3>
+              <ul class="catalog-list">
+                <li><button type="button" class="catalog-item" data-desc="Run QEMU/KVM virtual machines (Windows/Linux) alongside lightweight Linux LXC containers sharing the host kernel, managed from one UI." data-specs="QEMU/KVM: Isolated OS VMs|LXC: Lightweight Linux containers|Unified UI: Compute, network &amp; storage"><span>KVM &amp; LXC</span><span>↗</span></button></li>
+                <li><button type="button" class="catalog-item" data-desc="Group multiple physical servers into a single cluster managed from any active node, requiring quorum and low-latency cluster networking." data-specs="Management: Web UI on any active node|Requirement: Quorum votes &amp; low-latency network"><span>Cluster Management</span><span>↗</span></button></li>
+                <li><button type="button" class="catalog-item" data-desc="Move running QEMU/KVM VMs between cluster nodes for maintenance or load balancing (requires compatible CPU, network &amp; storage; no PCI passthrough)." data-specs="Supported: Running QEMU/KVM VMs|Check: CPU flags, shared storage &amp; network"><span>Live Migration</span><span>↗</span></button></li>
+                <li><button type="button" class="catalog-item" data-desc="HA Manager monitors configured VMs/containers and restarts workloads on healthy nodes if a host fails (3+ nodes recommended for reliable quorum)." data-specs="Minimum recommended: 3 nodes for quorum|Requirement: Sufficient standby capacity &amp; shared storage"><span>High Availability (HA)</span><span>↗</span></button></li>
+                <li><button type="button" class="catalog-item" data-desc="Choose distributed shared Ceph storage across nodes or local ZFS pools with snapshots and data-integrity checks." data-specs="Ceph: Multi-node distributed storage|ZFS: Local pool with snapshots &amp; checksums"><span>Ceph &amp; ZFS Storage</span><span>↗</span></button></li>
+                <li><button type="button" class="catalog-item" data-desc="Create VMs/containers, open consoles, manage networks, storage, backups, migrations and role-based access (RBAC) from any browser." data-specs="Features: Browser console, RBAC permissions, REST API &amp; integrated firewall"><span>Web Management</span><span>↗</span></button></li>
+              </ul>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <div class="catalog-col" id="px-suite">
+        <details open>
+          <summary>Proxmox Backup Server (PBS)</summary>
+          <div class="catalog-body">
+            <div class="catalog-group">
+              <h3>Smart Backups. On-Time Recovery.</h3>
+              <ul class="catalog-list">
+                <li><button type="button" class="catalog-item" data-desc="Incremental, deduplicated backups with client-side encryption, integrity verification and remote off-site sync." data-specs="Flow: Proxmox VE (VM &amp; Container) → Backup Server (Deduplication) → Remote Sync (Off-site Backup)|Features: Incremental, Zstandard, encryption, integrity check"><span>Proxmox Backup Server</span><span>↗</span></button></li>
+              </ul>
+            </div>
+          </div>
+        </details>
+
+        <details open>
+          <summary>Proxmox Mail Gateway (PMG)</summary>
+          <div class="catalog-body">
+            <div class="catalog-group">
+              <h3>Protect Email Before Threats Reach Users</h3>
+              <ul class="catalog-list">
+                <li><button type="button" class="catalog-item" data-desc="Inbound and outbound email security proxy filtering spam, phishing, viruses and malware with customizable policies." data-specs="Capabilities: Anti-spam, anti-phishing, anti-virus/malware, custom mail rules"><span>Proxmox Mail Gateway</span><span>↗</span></button></li>
+              </ul>
+            </div>
+          </div>
+        </details>
+
+        <details open>
+          <summary>Proxmox Datacenter Manager</summary>
+          <div class="catalog-body">
+            <div class="catalog-group">
+              <h3>Manage Multiple Clusters from One Place</h3>
+              <ul class="catalog-list">
+                <li><button type="button" class="catalog-item" data-desc="Monitor and operate distributed Proxmox environments across multiple sites with centralized UI and role-based access." data-specs="Capabilities: Centralized UI, multi-cluster management, role-based access control"><span>Proxmox Datacenter Manager</span><span>↗</span></button></li>
+              </ul>
+            </div>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <dialog class="catalog-dialog" aria-labelledby="px-dlg-title">
+      <div class="catalog-dialog__head"><p class="catalog-dialog__cat"></p><h2 id="px-dlg-title"></h2><button type="button" class="catalog-dialog__close" aria-label="Close">&times;</button></div>
+      <div class="catalog-dialog__body"><p class="catalog-dialog__desc"></p><dl class="catalog-specs" hidden></dl><p class="catalog-dialog__note" hidden></p><div class="catalog-dialog__actions"><a class="btn btn--primary btn--sm catalog-dialog__cta" href="#consult">Request Consultation {{icon:arrow-right}}</a></div></div>
+    </dialog>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">VaciF deployment partnership</p>
+      <h2>From Survey to Stable Operations</h2>
+      <p>VaciF architects Proxmox clusters tailored to your real-world workloads and availability targets.</p>
+    </div>
+    <ol class="steps" style="--cols:5">
+      <li class="reveal"><h3>Survey</h3><p>Audit servers, storage, network and VM workloads.</p></li>
+      <li class="reveal"><h3>Design</h3><p>Define cluster topology, Ceph/ZFS, HA and backup targets.</p></li>
+      <li class="reveal"><h3>Deploy</h3><p>Install nodes, configure networking, PBS and Mail Gateway.</p></li>
+      <li class="reveal"><h3>Test</h3><p>Verify live migration, HA failover and backup restores.</p></li>
+      <li class="reveal"><h3>Operate</h3><p>Hand over docs, RBAC policies and ongoing support.</p></li>
+    </ol>
+  </div>
+</section>
