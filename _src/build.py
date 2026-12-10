@@ -43,7 +43,7 @@ CONFIG = {
     "rep": "10th Floor, Viet A Building, 9 Duy Tan Street, Cau Giay Ward, Hanoi, Vietnam",
     "hours": "Mon – Fri, 8:30 AM – 5:30 PM (GMT+7)",
     "linkedin": "https://www.linkedin.com/company/vacif/",
-    "zalo": "https://zalo.me/02873035399",
+    "zalo": "https://zalo.me/84862308878",
     "web3forms_key": "YOUR_WEB3FORMS_ACCESS_KEY",  # get a free key at https://web3forms.com
     "profile_pdf": "",                             # e.g. "assets/files/VaciF-Company-Profile-EN.pdf"
 }
