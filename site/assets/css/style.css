@@ -73,7 +73,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
 .muted { color: var(--muted); }
 .mt-0 { margin-top: 0 !important; }
 .mb-0 { margin-bottom: 0 !important; }
-.mt-lg { margin-top: 2.5rem; }
+.mt-lg { margin-top: clamp(40px, 5vw, 64px) !important; }
 
 /* reveal on scroll */
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
@@ -370,8 +370,8 @@ a.card--glass:hover { background: rgba(255, 255, 255, .14); border-color: rgba(2
 .marquee__track { display: flex; gap: 22px; width: max-content; animation: marquee 50s linear infinite; }
 .marquee:hover .marquee__track { animation-play-state: paused; }
 .marquee__item { width: 180px; height: 92px; flex: none; display: grid; place-items: center; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 16px 22px; }
-.marquee__item img { max-height: 48px; width: auto; object-fit: contain; filter: grayscale(1) opacity(.75); transition: filter .25s; }
-.marquee__item:hover img { filter: none; }
+.marquee__item img { max-height: 48px; width: auto; object-fit: contain; transition: transform .25s; }
+.marquee__item:hover img { transform: scale(1.04); }
 @keyframes marquee { to { transform: translateX(calc(-50% - 11px)); } }
 .logo-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
 .logo-grid .marquee__item { width: auto; }

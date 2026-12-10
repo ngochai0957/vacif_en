@@ -21,7 +21,7 @@ Placeholders available inside fragments:
     {{root}}          relative path to site root ("" or "../")
     {{icon:NAME}}     inline SVG icon (see ICONS below)
 """
-import json, os, re, shutil, sys
+import hashlib, json, os, re, shutil, sys
 from datetime import date
 from html import escape
 
@@ -52,7 +52,7 @@ NAV = {
     "solutions": {
         "label": "Solutions", "href": "solutions/",
         "items": [
-            ("solutions/network-security.html", "Network Security", "NGFW, IPS, EDR/XDR, 24/7 SOC", "shield"),
+            ("solutions/network-security.html", "Cybersecurity", "NGFW, IPS, EDR/XDR, 24/7 SOC", "shield"),
             ("solutions/data-protection.html", "Data Protection", "DLP, encryption, access control", "lock"),
             ("solutions/backup-recovery.html", "Backup & Disaster Recovery", "Immutable backup, RPO/RTO, DR", "refresh"),
             ("solutions/information-security.html", "Information Security", "SIEM, SOC, risk & compliance", "eye"),
@@ -63,8 +63,8 @@ NAV = {
     "services": {
         "label": "Services", "href": "services/",
         "items": [
-            ("services/firewall-as-a-service.html", "Firewall-as-a-Service", "Fully managed firewall subscription", "flame"),
-            ("services/security-as-a-service.html", "Security-as-a-Service", "Multi-layer security on an OPEX model", "layers"),
+            ("services/firewall-as-a-service.html", "Firewall Leasing", "Fully managed firewall subscription", "flame"),
+            ("services/security-as-a-service.html", "Security Solution Leasing", "Multi-layer security on an OPEX model", "layers"),
             ("services/security-assessment.html", "Security Assessment & Pentesting", "VA, penetration testing, audits", "search"),
             ("services/vietnam-security-level-compliance.html", "Vietnam Security Level Compliance", "Information system security levels 1–5", "award"),
             ("services/iso-27001-consulting.html", "ISO/IEC 27001 Consulting", "ISMS design & certification readiness", "file"),
@@ -373,7 +373,7 @@ def page_html(meta, body, rel_out):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{r}assets/css/style.css">
+<link rel="stylesheet" href="{r}assets/css/style.css?v={CSS_VER}">
 <script type="application/ld+json">{org_jsonld()}</script>{extra_ld}
 </head>
 <body class="page-{meta.get("nav", "page")}">
@@ -385,7 +385,7 @@ def page_html(meta, body, rel_out):
 {cta}
 </main>
 {footer(r)}
-<script src="{r}assets/js/main.js" defer></script>
+<script src="{r}assets/js/main.js?v={JS_VER}" defer></script>
 </body>
 </html>
 '''
@@ -412,7 +412,12 @@ def build():
         p = os.path.join(css_dir, part)
         if os.path.exists(p):
             bundle.append(f"/* ===== {part} ===== */\n" + open(p, encoding="utf-8").read())
-    open(os.path.join(css_dir, "style.css"), "w", encoding="utf-8").write("\n".join(bundle))
+    bundle_css = "\n".join(bundle)
+    open(os.path.join(css_dir, "style.css"), "w", encoding="utf-8").write(bundle_css)
+    global CSS_VER, JS_VER
+    CSS_VER = hashlib.md5(bundle_css.encode("utf-8")).hexdigest()[:8]
+    js_path = os.path.join(SITE, "assets", "js", "main.js")
+    JS_VER = hashlib.md5(open(js_path, "rb").read()).hexdigest()[:8]
 
     urls = []
     for dirpath, _, files in os.walk(PAGES):

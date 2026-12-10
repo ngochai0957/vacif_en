@@ -372,7 +372,7 @@ crumb: Sophos
 </section>
 
 <!-- Hardware Section (matches "THIẾT BỊ SOPHOS – Hạ tầng bảo mật đồng bộ") -->
-<section class="section" id="hardware">
+<section class="section" id="hardware" data-catalog>
   <div class="container">
     <div class="section-head">
       <p class="eyebrow">Sophos Hardware</p>
@@ -409,18 +409,18 @@ crumb: Sophos
             <div class="catalog-group">
               <h3>AP6 Series</h3>
               <ul class="catalog-list catalog-list--2">
-                <li><span class="catalog-item"><span>AP6 420</span><span>›</span></span></li>
-                <li><span class="catalog-item"><span>AP6 420E</span><span>›</span></span></li>
-                <li><span class="catalog-item"><span>AP6 840</span><span>›</span></span></li>
-                <li><span class="catalog-item"><span>AP6 840E</span><span>›</span></span></li>
-                <li><span class="catalog-item"><span>AP6 420X Outdoor</span><span>›</span></span></li>
+                <li><button type="button" class="catalog-item" data-desc="Indoor Wi-Fi 6 enterprise access point managed centrally in Sophos Central." data-specs="Standard: Wi-Fi 6 (802.11ax)|Placement: Indoor|Management: Sophos Central"><span>AP6 420</span><span>›</span></button></li>
+                <li><button type="button" class="catalog-item" data-desc="Indoor Wi-Fi 6E enterprise access point with 6 GHz spectrum support." data-specs="Standard: Wi-Fi 6E (802.11ax, 6 GHz)|Placement: Indoor|Management: Sophos Central"><span>AP6 420E</span><span>›</span></button></li>
+                <li><button type="button" class="catalog-item" data-desc="High-density indoor Wi-Fi 6 access point for busy offices and campuses." data-specs="Standard: Wi-Fi 6 (802.11ax)|Placement: Indoor high-density|Management: Sophos Central"><span>AP6 840</span><span>↗</span></button></li>
+                <li><button type="button" class="catalog-item" data-desc="High-density indoor Wi-Fi 6E access point for maximum client concurrency." data-specs="Standard: Wi-Fi 6E (802.11ax, 6 GHz)|Placement: Indoor high-density|Management: Sophos Central"><span>AP6 840E</span><span>↗</span></button></li>
+                <li><button type="button" class="catalog-item" data-desc="Ruggedized outdoor Wi-Fi 6 access point for warehouses, yards and campuses." data-specs="Standard: Wi-Fi 6 (802.11ax)|Placement: Outdoor (weather-resistant)|Management: Sophos Central"><span>AP6 420X Outdoor</span><span>↗</span></button></li>
               </ul>
             </div>
             <div class="catalog-group">
               <h3>Wi-Fi Upgrades</h3>
               <ul class="catalog-list catalog-list--2">
-                <li><span class="catalog-item"><span>Upgrade to Wi-Fi 6E</span><span>›</span></span></li>
-                <li><span class="catalog-item"><span>Migrate from APX Series</span><span>›</span></span></li>
+                <li><button type="button" class="catalog-item" data-desc="Plan your upgrade to 6 GHz Wi-Fi 6E with AP6 420E and AP6 840E access points." data-specs="Recommended models: AP6 420E, AP6 840E|Benefits: Less interference, higher capacity"><span>Upgrade to Wi-Fi 6E</span><span>↗</span></button></li>
+                <li><button type="button" class="catalog-item" data-desc="Transition smoothly from legacy Sophos APX Series access points to AP6 Series." data-specs="Source: Legacy APX Series|Target: AP6 Series|Management: Unified in Sophos Central"><span>Migrate from APX Series</span><span>↗</span></button></li>
               </ul>
             </div>
           </div>
@@ -434,28 +434,44 @@ crumb: Sophos
             <div class="catalog-group">
               <h3>CS Series</h3>
               <ul class="catalog-list catalog-list--2">
-                <li><span class="catalog-item"><span>CS101-8</span><span>›</span></span></li>
-                <li><span class="catalog-item"><span>CS101-8FP</span><span>›</span></span></li>
-                <li><span class="catalog-item"><span>CS110-24</span><span>›</span></span></li>
-                <li><span class="catalog-item"><span>CS110-24FP</span><span>›</span></span></li>
-                <li><span class="catalog-item"><span>CS110-48</span><span>›</span></span></li>
-                <li><span class="catalog-item"><span>CS110-48FP</span><span>›</span></span></li>
-                <li><span class="catalog-item"><span>CS110-48P</span><span>›</span></span></li>
+                <li><button type="button" class="catalog-item" data-desc="Compact 8-port Gigabit desktop/wall access switch." data-specs="Access ports: 8 × 1 GbE RJ45|PoE: Non-PoE|Management: Sophos Central"><span>CS101-8</span><span>↗</span></button></li>
+                <li><button type="button" class="catalog-item" data-desc="Compact 8-port Gigabit Full-PoE+ access switch for APs and IP phones." data-specs="Access ports: 8 × 1 GbE RJ45|PoE: Full PoE+|Management: Sophos Central"><span>CS101-8FP</span><span>↗</span></button></li>
+                <li><button type="button" class="catalog-item" data-desc="24-port Gigabit access switch with SFP+ fiber uplinks." data-specs="Access ports: 24 × 1 GbE RJ45|PoE: Non-PoE|Management: Sophos Central"><span>CS110-24</span><span>↗</span></button></li>
+                <li><button type="button" class="catalog-item" data-desc="24-port Gigabit Full-PoE+ access switch." data-specs="Access ports: 24 × 1 GbE RJ45|PoE: Full PoE+|Management: Sophos Central"><span>CS110-24FP</span><span>↗</span></button></li>
+                <li><button type="button" class="catalog-item" data-desc="48-port Gigabit access switch for larger offices." data-specs="Access ports: 48 × 1 GbE RJ45|PoE: Non-PoE|Management: Sophos Central"><span>CS110-48</span><span>↗</span></button></li>
+                <li><button type="button" class="catalog-item" data-desc="48-port Gigabit Full-PoE+ access switch." data-specs="Access ports: 48 × 1 GbE RJ45|PoE: Full PoE+|Management: Sophos Central"><span>CS110-48FP</span><span>↗</span></button></li>
+                <li><button type="button" class="catalog-item" data-desc="48-port Gigabit PoE+ access switch with shared PoE budget." data-specs="Access ports: 48 × 1 GbE RJ45|PoE: PoE+|Management: Sophos Central"><span>CS110-48P</span><span>↗</span></button></li>
               </ul>
             </div>
             <div class="catalog-group">
               <h3>PoE &amp; Multi-Gig</h3>
               <ul class="catalog-list catalog-list--2">
-                <li><span class="catalog-item"><span>CS210-8FP</span><span>›</span></span></li>
-                <li><span class="catalog-item"><span>CS210-24FP</span><span>›</span></span></li>
-                <li><span class="catalog-item"><span>CS210-48FP</span><span>›</span></span></li>
-                <li><span class="catalog-item"><span>CS1010-8FP</span><span>›</span></span></li>
+                <li><button type="button" class="catalog-item" data-desc="8-port Multi-Gigabit Full-PoE+ switch for Wi-Fi 6 / 6E access points." data-specs="Access ports: 8 × Multi-Gig (2.5 GbE)|PoE: Full PoE+|Management: Sophos Central"><span>CS210-8FP</span><span>↗</span></button></li>
+                <li><button type="button" class="catalog-item" data-desc="24-port Multi-Gigabit Full-PoE+ switch." data-specs="Access ports: 24 × Multi-Gig (2.5 GbE)|PoE: Full PoE+|Management: Sophos Central"><span>CS210-24FP</span><span>↗</span></button></li>
+                <li><button type="button" class="catalog-item" data-desc="48-port Multi-Gigabit Full-PoE+ switch." data-specs="Access ports: 48 × Multi-Gig (2.5 GbE)|PoE: Full PoE+|Management: Sophos Central"><span>CS210-48FP</span><span>↗</span></button></li>
+                <li><button type="button" class="catalog-item" data-desc="8-port 10GbE Multi-Gigabit Full-PoE++ aggregation/access switch." data-specs="Access ports: 8 × Multi-Gig (up to 10 GbE)|PoE: Full PoE++|Management: Sophos Central"><span>CS1010-8FP</span><span>↗</span></button></li>
               </ul>
             </div>
           </div>
         </details>
       </div>
     </div>
+
+    <dialog class="catalog-dialog" aria-labelledby="hw-dlg-title">
+      <div class="catalog-dialog__head">
+        <p class="catalog-dialog__cat"></p>
+        <h2 id="hw-dlg-title"></h2>
+        <button type="button" class="catalog-dialog__close" aria-label="Close">&times;</button>
+      </div>
+      <div class="catalog-dialog__body">
+        <p class="catalog-dialog__desc"></p>
+        <dl class="catalog-specs" hidden></dl>
+        <p class="catalog-dialog__note" hidden></p>
+        <div class="catalog-dialog__actions">
+          <a class="btn btn--primary btn--sm catalog-dialog__cta" href="#consult">Request Consultation {{icon:arrow-right}}</a>
+        </div>
+      </div>
+    </dialog>
   </div>
 </section>
 
