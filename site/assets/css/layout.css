@@ -2,8 +2,8 @@
 .topbar { background: var(--navy-deep); color: #c9d4ff; font-size: .8rem; }
 .topbar__inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 36px; }
 .topbar__tagline { margin: 0; font-weight: 500; }
-.topbar__links { display: flex; gap: 22px; }
-.topbar__links a { color: #e6ecff; display: inline-flex; align-items: center; gap: 6px; font-weight: 500; }
+.topbar__links { display: flex; gap: 22px; align-items: center; }
+.topbar__links a, .topbar__mails { color: #e6ecff; display: inline-flex; align-items: center; gap: 6px; font-weight: 500; }
 .topbar__links a:hover { color: var(--cyan); }
 .topbar .ico { width: 14px; height: 14px; color: var(--cyan); }
 
@@ -114,7 +114,7 @@
   .footer__grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 600px) {
-  .topbar__links a:last-child { display: none; }
+  .topbar__mails { display: none; }
   .footer__grid { grid-template-columns: 1fr; gap: 28px; padding-top: 48px; }
   .mega--cols ul { grid-template-columns: 1fr; }
   .footer__bottom-inner { justify-content: center; text-align: center; }

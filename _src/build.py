@@ -167,7 +167,7 @@ def topbar(r):
     <p class="topbar__tagline">VaciF – Enterprise Network &amp; Cybersecurity Solutions in Vietnam</p>
     <div class="topbar__links">
       <a href="tel:{c["phone_href"]}">{icon("phone")}{c["phone"]}</a>
-      <a href="mailto:{c["emails"]["sales"]}">{icon("mail")}{c["emails"]["sales"]}</a>
+      <span class="topbar__mails">{icon("mail")}<a href="mailto:{c["emails"]["sales"]}">{c["emails"]["sales"]}</a> &amp; <a href="mailto:{c["emails"]["info"]}">{c["emails"]["info"]}</a></span>
     </div>
   </div>
 </div>'''
