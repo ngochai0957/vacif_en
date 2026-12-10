@@ -329,10 +329,12 @@ a.card--glass:hover { background: rgba(255, 255, 255, .14); border-color: rgba(2
 
 /* ---------- Stats ---------- */
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.stat { text-align: center; padding: 26px 16px; }
-.stat__num { font-size: clamp(2.2rem, 1.6rem + 2vw, 3.2rem); font-weight: 800; line-height: 1; color: var(--blue); }
-.stat__label { display: block; margin-top: 10px; font-weight: 700; color: var(--heading); }
-.stat__sub { display: block; font-size: .85rem; color: var(--muted); }
+.stat { display: flex; align-items: center; justify-content: center; gap: 18px; text-align: left; padding: 24px 20px; }
+.stat__ico { width: 64px; height: 64px; flex: none; border-radius: 50%; display: grid; place-items: center; background: #edf2ff; color: var(--blue-2); }
+.stat__ico .ico { width: 28px; height: 28px; }
+.stat__num { display: block; font-size: clamp(2rem, 1.5rem + 1.6vw, 2.75rem); font-weight: 800; line-height: 1; color: var(--blue); }
+.stat__label { display: block; margin-top: 6px; font-weight: 700; color: var(--heading); }
+.stat__sub { display: block; font-size: .84rem; color: var(--muted); }
 
 /* ---------- Process steps ---------- */
 .steps { display: grid; grid-template-columns: repeat(var(--cols, 3), 1fr); gap: 24px; list-style: none; padding: 0; margin: 0; counter-reset: step; }
