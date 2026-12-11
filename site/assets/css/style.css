@@ -1806,7 +1806,7 @@ a.card--glass:hover {
 
 @media (max-width: 960px) {
   .hero__inner { grid-template-columns: 1fr; }
-  .hero__art img { max-width: 260px; margin: 12px auto 0; }
+  .hero__art img { max-width: min(100%, 340px); margin: 12px auto 0; }
   .mv { grid-template-columns: 1fr; }
 }
 @media (max-width: 600px) {
