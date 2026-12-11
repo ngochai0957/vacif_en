@@ -187,8 +187,8 @@
       var key = data.get("access_key") || "";
       if (!key || key.indexOf("YOUR_") === 0) {           // not configured yet -> open email client
         var lines = ["Name: " + data.get("name"), "Company: " + data.get("company"), "Email: " + data.get("email"),
-          "Phone: " + (data.get("phone") || "-"), "Interest: " + (data.get("interest") || "-"), "", data.get("message")];
-        window.location.href = "mailto:Nhu.pham@vacif.com?subject=" + encodeURIComponent("Consultation request – " + data.get("company")) +
+        "Phone: " + (data.get("phone") || "-"), "Interest: " + (data.get("interest") || "-"), "", data.get("message")];
+        window.location.href = "mailto:nhu.pham@vacif.com?subject=" + encodeURIComponent("Consultation request – " + data.get("company")) +
           "&body=" + encodeURIComponent(lines.join("\n"));
         setStatus("Opening your email client…", "is-ok");
         return;

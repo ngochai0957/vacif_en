@@ -44,7 +44,7 @@ CONFIG = {
     "hours": "Mon – Fri, 8:30 AM – 5:30 PM (GMT+7)",
     "linkedin": "https://www.linkedin.com/company/vacif/",
     "zalo": "https://zalo.me/84862308878",
-    "web3forms_key": "c1f642d3-c410-4943-a042-3a71664d3693",  # get a free key at https://web3forms.com
+    "web3forms_key": "d3fb7c9f-c601-45f5-b5ff-6e82d3c0529e",  # get a free key at https://web3forms.com
     "profile_pdf": "",                             # e.g. "assets/files/VaciF-Company-Profile-EN.pdf"
 }
 
