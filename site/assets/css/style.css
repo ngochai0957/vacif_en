@@ -1680,6 +1680,39 @@ a.card--glass:hover {
     grid-template-columns: 1fr;
   }
 
+  .stats {
+    gap: 0;
+  }
+
+  .stat {
+    justify-content: flex-start;
+    gap: 14px;
+    padding: 13px 14px;
+  }
+
+  .stat__ico {
+    width: 44px;
+    height: 44px;
+  }
+
+  .stat__ico .ico {
+    width: 20px;
+    height: 20px;
+  }
+
+  .stat__num {
+    font-size: 1.45rem;
+  }
+
+  .stat__label {
+    margin-top: 2px;
+    font-size: .9rem;
+  }
+
+  .stat__sub {
+    font-size: .78rem;
+  }
+
   .steps {
     --cols: 1 !important;
   }
@@ -1779,5 +1812,6 @@ a.card--glass:hover {
 @media (max-width: 600px) {
   .hero h1 { font-size: clamp(1.75rem, 7.5vw, 2.2rem); }
   .stats-bar .stat + .stat { border-left: 0; border-top: 1px solid var(--line); }
-  .stats-bar { margin-top: -50px; }
+  .stats-bar { margin-top: -36px; }
+  .stats-bar .stats { padding: 4px 8px; }
 }

@@ -1468,6 +1468,39 @@ a.card--glass:hover {
     grid-template-columns: 1fr;
   }
 
+  .stats {
+    gap: 0;
+  }
+
+  .stat {
+    justify-content: flex-start;
+    gap: 14px;
+    padding: 13px 14px;
+  }
+
+  .stat__ico {
+    width: 44px;
+    height: 44px;
+  }
+
+  .stat__ico .ico {
+    width: 20px;
+    height: 20px;
+  }
+
+  .stat__num {
+    font-size: 1.45rem;
+  }
+
+  .stat__label {
+    margin-top: 2px;
+    font-size: .9rem;
+  }
+
+  .stat__sub {
+    font-size: .78rem;
+  }
+
   .steps {
     --cols: 1 !important;
   }

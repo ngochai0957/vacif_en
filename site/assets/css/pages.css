@@ -76,5 +76,6 @@
 @media (max-width: 600px) {
   .hero h1 { font-size: clamp(1.75rem, 7.5vw, 2.2rem); }
   .stats-bar .stat + .stat { border-left: 0; border-top: 1px solid var(--line); }
-  .stats-bar { margin-top: -50px; }
+  .stats-bar { margin-top: -36px; }
+  .stats-bar .stats { padding: 4px 8px; }
 }
