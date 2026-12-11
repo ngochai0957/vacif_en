@@ -33,11 +33,11 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
 .mb-0 { margin-bottom: 0 !important; }
 .mt-lg { margin-top: clamp(40px, 5vw, 64px) !important; }
 
-/* reveal on scroll */
-.reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
-.reveal.is-visible { opacity: 1; transform: none; }
+/* reveal on scroll (only hidden when JS is active) */
+.js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
+.js .reveal.is-visible { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .reveal { opacity: 1; transform: none; transition: none; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
   * { animation: none !important; }
 }

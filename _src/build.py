@@ -44,7 +44,7 @@ CONFIG = {
     "hours": "Mon – Fri, 8:30 AM – 5:30 PM (GMT+7)",
     "linkedin": "https://www.linkedin.com/company/vacif/",
     "zalo": "https://zalo.me/84862308878",
-    "web3forms_key": "YOUR_WEB3FORMS_ACCESS_KEY",  # get a free key at https://web3forms.com
+    "web3forms_key": "c1f642d3-c410-4943-a042-3a71664d3693",  # get a free key at https://web3forms.com
     "profile_pdf": "",                             # e.g. "assets/files/VaciF-Company-Profile-EN.pdf"
 }
 
@@ -206,7 +206,7 @@ def header(r, nav_key, vi_url):
       {simple("about", "About Us", "about.html")}
       {simple("contact", "Contact", "contact.html")}
       </ul>
-      <div class="nav__mobile-cta"><a class="btn btn--light" href="#consult">Request Consultation</a></div>
+      <div class="nav__mobile-cta"><a class="btn btn--primary" href="#consult">Request Consultation</a></div>
     </nav>
     <div class="header__actions">
       <div class="lang" role="group" aria-label="Language">
@@ -374,6 +374,7 @@ def page_html(meta, body, rel_out):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{r}assets/css/style.css?v={CSS_VER}">
+<script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">{org_jsonld()}</script>{extra_ld}
 </head>
 <body class="page-{meta.get("nav", "page")}">

@@ -188,7 +188,7 @@
       if (!key || key.indexOf("YOUR_") === 0) {           // not configured yet -> open email client
         var lines = ["Name: " + data.get("name"), "Company: " + data.get("company"), "Email: " + data.get("email"),
           "Phone: " + (data.get("phone") || "-"), "Interest: " + (data.get("interest") || "-"), "", data.get("message")];
-        window.location.href = "mailto:sales@vacif.com?subject=" + encodeURIComponent("Consultation request – " + data.get("company")) +
+        window.location.href = "mailto:Nhu.pham@vacif.com?subject=" + encodeURIComponent("Consultation request – " + data.get("company")) +
           "&body=" + encodeURIComponent(lines.join("\n"));
         setStatus("Opening your email client…", "is-ok");
         return;
@@ -201,7 +201,7 @@
           if (res.success) { form.reset(); setStatus("Thank you! Our team will contact you within one business day.", "is-ok"); }
           else throw new Error(res.message);
         })
-        .catch(function () { setStatus("Sorry, something went wrong. Please email sales@vacif.com or call +84 28 7303 5399.", "is-err"); })
+        .catch(function () { setStatus("Sorry, something went wrong. Please email Nhu.pham@vacif.com or call +84 28 7303 5399.", "is-err"); })
         .then(function () { btn.disabled = false; });
     });
   });
